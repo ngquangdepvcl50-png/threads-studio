@@ -4,33 +4,41 @@
   "release_published": false,
   "download_url": "",
   "changelog": "",
-  "updated_at": "2026-12-14T22:47:18",
-  "total_keys": 1,
+  "updated_at": "2026-12-14T22:58:55",
+  "total_keys": 2,
   "revoked_ids": [
-    "K36477E8"
+    "K71EF6FC"
   ],
   "revoked_keys": [
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzM2NDc3RTgiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.Z5wnfOjWk-MSA1uFar1IFejSLQaXRBukSjlnHLypjZv0okq4uzmSrl2nKgyxjIQ9n_JvJlJnay2iLpcad7_9sGL7I4W5nnp8PW1tWIqt7poMGbzLNv0DXncf4eODjpTU2gbi-9MsPEoHWguCeOtuWh-0QMNcwhp20enxKUFsXBG9a7BRVkBsod72CAgLUyd7NrC8AGEO4mKiV3ZTg-EQHGzhAJ7EsTZLUUlRy4mgtAFPdUYfFUas0scZB3lptRY1awvVvExp-mP1fz1owO4pCGDOxHbfHnATxGNwfMgduoLs5qCJAQOFS7i07wJGrfzHVIty1o1ZWG9dVFBqc76p5g"
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0xMTExLTIyMjItMzMzMyIsImUiOiIyMDI3LTAzLTE0IiwicCI6IlBSTy05MEQiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzcxRUY2RkMiLCJ1IjoiS2hhY2ggVklQIn0.StpC7LIRDiceAXeS6PMlTKchvxRcAXXyoyYMyJe8rfIMkELs6qLephMU4aQVj_TH28gzxqVEb7SinteRukeiT85SerZDRZqfY9xPgy-Fboh-VpAoXK9CSnAlaHHiu6sPzx0QzQXT_IGvEXYyo7dDhHf8Ge5961jnKJC3A21SWjg"
   ],
-  "deleted_ids": [
-    "K36477E8"
-  ],
-  "deleted_keys": [
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzM2NDc3RTgiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.Z5wnfOjWk-MSA1uFar1IFejSLQaXRBukSjlnHLypjZv0okq4uzmSrl2nKgyxjIQ9n_JvJlJnay2iLpcad7_9sGL7I4W5nnp8PW1tWIqt7poMGbzLNv0DXncf4eODjpTU2gbi-9MsPEoHWguCeOtuWh-0QMNcwhp20enxKUFsXBG9a7BRVkBsod72CAgLUyd7NrC8AGEO4mKiV3ZTg-EQHGzhAJ7EsTZLUUlRy4mgtAFPdUYfFUas0scZB3lptRY1awvVvExp-mP1fz1owO4pCGDOxHbfHnATxGNwfMgduoLs5qCJAQOFS7i07wJGrfzHVIty1o1ZWG9dVFBqc76p5g"
-  ],
+  "deleted_ids": [],
+  "deleted_keys": [],
   "key_overrides": {
-    "K956EB56": {
+    "KA548174": {
       "revoked": false,
-      "tier": "STANDARD",
-      "expires_at": "LIFETIME",
-      "machine_id": "TCSV-3BC6-600B-114E"
+      "tier": "PRO",
+      "expires_at": "2027-01-13",
+      "machine_id": "TCSV-9999-8888-7777"
     },
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJTVEQtTElGRVRJTUUiLCJ0IjoiU1RBTkRBUkQiLCJpIjoiMjAyNi0xMi0xNCIsImsiOiJLOTU2RUI1NiIsInUiOiJLaMOhY2ggaMOgbmcifQ.FgWXnGs92nF9OdfF8RkFO9k6sxN4fe74KdPquYxhbeF1lJ87kIjk2qkX0np3kK3hc4FEjdcJB65raTWRy5sgxI5GwfbOFdroflEWiHhWT3M0_4mQnMlkkH0Y7B8ZQJlV8lhZgtBTjB2inAK7Hw-XcnTL6tjbIJqwFYmV9EXDwAuymTam_85vZc2duB1m-bnbl9fJUMXYcwXwpFIyHK7WN6ezD5gg3p1IBgvMsGG_vfEXxp8ptj60kzjBEU2WXaddEdrRcagNJ8Kvyh3MqZp0HDZUsm_3MKN9a5rnNbN7kmJsnnxL86q-5NRD8EYBtKYi8A2R3G-DZlhZqlKeZYMBXg": {
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi05OTk5LTg4ODgtNzc3NyIsImUiOiIyMDI3LTAxLTEzIiwicCI6IlBSTy0zMEQiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiS0E1NDgxNzQiLCJ1IjoiS2hhY2ggTW9pIn0.a1723Pe2mHGIy8W-R86ZZWJQYdH2EwNKeOXP1CDQhXDX0P5pC10zb2kEjCkjak0RgjZz90rErtiNGJu-dPEq0KEamGYJfmaqlUwIb9lL7nKFxulc4NhpbqFrEFvLkzMSvNqny914wy5wljS1QvG-NuG2VL_-ATatgTWuESb5E0c": {
       "revoked": false,
-      "tier": "STANDARD",
-      "expires_at": "LIFETIME",
-      "machine_id": "TCSV-3BC6-600B-114E"
+      "tier": "PRO",
+      "expires_at": "2027-01-13",
+      "machine_id": "TCSV-9999-8888-7777"
+    },
+    "K71EF6FC": {
+      "revoked": true,
+      "tier": "PRO",
+      "expires_at": "2027-03-14",
+      "machine_id": "TCSV-1111-2222-3333"
+    },
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0xMTExLTIyMjItMzMzMyIsImUiOiIyMDI3LTAzLTE0IiwicCI6IlBSTy05MEQiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzcxRUY2RkMiLCJ1IjoiS2hhY2ggVklQIn0.StpC7LIRDiceAXeS6PMlTKchvxRcAXXyoyYMyJe8rfIMkELs6qLephMU4aQVj_TH28gzxqVEb7SinteRukeiT85SerZDRZqfY9xPgy-Fboh-VpAoXK9CSnAlaHHiu6sPzx0QzQXT_IGvEXYyo7dDhHf8Ge5961jnKJC3A21SWjg": {
+      "revoked": true,
+      "tier": "PRO",
+      "expires_at": "2027-03-14",
+      "machine_id": "TCSV-1111-2222-3333"
     }
   },
-  "manifest_sig": "UspvMyHniFmLy9YXDpM48jymae9LWl0vJln3JoX2Fi1CUXGqSTILm0P9LeWu5vjifvnXS67uGC9EeHlG4fvZmxdCaejsvqWgcEcAhJ5m0cfx8Ot_W5VGMglb-0AixVT7NsUUPQp4jPbeGe2b5Ul0_E4dk4ZjOqU6r2sdlJmhwinhwmQlb2iHjGpS4sSRDEaR_420yRSLpuvvk25h4tvrKHzmYHzOE4sgRDD2f3MWZrwxPjqmB1Yl04Fbi2c5YgF4KqpRquOQzGE_SvZLHHf3IzY0xmf8WpGZhhQYksEj-mjx84BZgcQNNXaEbt_eDDJE6gQjsotRUybBX-VzmVAqMA"
+  "manifest_sig": "N0mllMM3ugZTS13cIJPip6mV0qN3aO52GLz4_Cf3KAturx-V4eIQHfyjgDrZffBNWxlb_aoW6M9MfrxBiTDEy-XDe6Mz5WgniX8gepM4SpAy6d0bK6ozdKTk4xI58deIKf9fzX8sEgaEHR3HEcD3uCKXVgW5d49K3DuiCSNxzY4"
 }
