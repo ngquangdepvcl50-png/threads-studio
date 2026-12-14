@@ -4,7 +4,7 @@
   "release_published": false,
   "download_url": "",
   "changelog": "",
-  "updated_at": "2026-12-14T19:24:48",
+  "updated_at": "2026-12-14T19:27:00",
   "total_keys": 1,
   "revoked_ids": [],
   "revoked_keys": [],
@@ -13,13 +13,13 @@
   "key_overrides": {
     "K36477E8": {
       "revoked": false,
-      "tier": "STANDARD",
+      "tier": "PRO",
       "expires_at": "LIFETIME",
       "machine_id": "TCSV-3BC6-600B-114E"
     },
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJTVEQtTElGRVRJTUUiLCJ0IjoiU1RBTkRBUkQiLCJpIjoiMjAyNi0xMi0xNCIsImsiOiJLMzY0NzdFOCIsInUiOiJLaMOhY2ggaMOgbmcifQ.b4b8Gi8FBFcM0p_g19-q7fxzdoJqJhXvURrYuTB1837mVbo8966JIvUW_pRsoBQjPJ2vQVZXgnfWIoex28usIlgtpeDNTzSi3RktCfE4NldsIc6iI_uw1VZq0qLgckOcIU6IdTghsDxg2zEjp1ND0Lai-zoOpAyVexstpW8IZSwfiU2NQBk5ex_cPXUyNEm7CLzl4ynzeKp62vCV66zOvOf30TKKucl816a_i4pcVHsy-al5O_eKYM9mDp__06pLBjMHVnIIJZWOpN-COtlpK9HLb9E68CVCAoYW1n2XkFVORN7N1Y6tRBJCbm7j2MgVVeLsAo2pDVcp95b82_pwkQ": {
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzM2NDc3RTgiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.Z5wnfOjWk-MSA1uFar1IFejSLQaXRBukSjlnHLypjZv0okq4uzmSrl2nKgyxjIQ9n_JvJlJnay2iLpcad7_9sGL7I4W5nnp8PW1tWIqt7poMGbzLNv0DXncf4eODjpTU2gbi-9MsPEoHWguCeOtuWh-0QMNcwhp20enxKUFsXBG9a7BRVkBsod72CAgLUyd7NrC8AGEO4mKiV3ZTg-EQHGzhAJ7EsTZLUUlRy4mgtAFPdUYfFUas0scZB3lptRY1awvVvExp-mP1fz1owO4pCGDOxHbfHnATxGNwfMgduoLs5qCJAQOFS7i07wJGrfzHVIty1o1ZWG9dVFBqc76p5g": {
       "revoked": false,
-      "tier": "STANDARD",
+      "tier": "PRO",
       "expires_at": "LIFETIME",
       "machine_id": "TCSV-3BC6-600B-114E"
     }
