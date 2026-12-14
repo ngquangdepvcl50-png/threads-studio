@@ -4,15 +4,13 @@
   "release_published": false,
   "download_url": "",
   "changelog": "",
-  "updated_at": "2026-12-14T23:10:13",
+  "updated_at": "2026-12-14T23:10:17",
   "total_keys": 1,
   "revoked_ids": [
-    "K36477E8",
-    "K956EB56"
+    "K36477E8"
   ],
   "revoked_keys": [
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzM2NDc3RTgiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.Z5wnfOjWk-MSA1uFar1IFejSLQaXRBukSjlnHLypjZv0okq4uzmSrl2nKgyxjIQ9n_JvJlJnay2iLpcad7_9sGL7I4W5nnp8PW1tWIqt7poMGbzLNv0DXncf4eODjpTU2gbi-9MsPEoHWguCeOtuWh-0QMNcwhp20enxKUFsXBG9a7BRVkBsod72CAgLUyd7NrC8AGEO4mKiV3ZTg-EQHGzhAJ7EsTZLUUlRy4mgtAFPdUYfFUas0scZB3lptRY1awvVvExp-mP1fz1owO4pCGDOxHbfHnATxGNwfMgduoLs5qCJAQOFS7i07wJGrfzHVIty1o1ZWG9dVFBqc76p5g",
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzk1NkVCNTYiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.COGbS8jriEgSqp9_sTpZS07afpzMHKUg4my6ccc1JcFV_K417dNjT1MgPbP49vcwq1NC9W2iZ_bLmwHudRPlRP9_SwdKlC_sib7qhtHyEeH-7LZp4qI_lWXkTFuDHUE9yb-HHxuFJzYl-7LfDlvxe-SioDrZROrTrkRdSpMpDpIgKVC9TnuMzeAg3fRYTItFOOEbh8gt4kcFhQ8juEHJJhTx2b9Or2yff_ha-Vt2G11yK82wOZFLb3MGGLFh9WuZOy3ntm_aYhrkTuQJvkuhSgc2W2eTOHfZXnavkjhJm4cYuFM0PRBTdGF_ixmrOv42IQoqQgy64_IJaruDiCgOhg"
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzM2NDc3RTgiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.Z5wnfOjWk-MSA1uFar1IFejSLQaXRBukSjlnHLypjZv0okq4uzmSrl2nKgyxjIQ9n_JvJlJnay2iLpcad7_9sGL7I4W5nnp8PW1tWIqt7poMGbzLNv0DXncf4eODjpTU2gbi-9MsPEoHWguCeOtuWh-0QMNcwhp20enxKUFsXBG9a7BRVkBsod72CAgLUyd7NrC8AGEO4mKiV3ZTg-EQHGzhAJ7EsTZLUUlRy4mgtAFPdUYfFUas0scZB3lptRY1awvVvExp-mP1fz1owO4pCGDOxHbfHnATxGNwfMgduoLs5qCJAQOFS7i07wJGrfzHVIty1o1ZWG9dVFBqc76p5g"
   ],
   "deleted_ids": [
     "K36477E8"
@@ -22,17 +20,17 @@
   ],
   "key_overrides": {
     "K956EB56": {
-      "revoked": true,
+      "revoked": false,
       "tier": "PRO",
       "expires_at": "LIFETIME",
       "machine_id": "TCSV-3BC6-600B-114E"
     },
     "TCSP-eyJ2IjoxLCJtIjoiVENTVi0zQkM2LTYwMEItMTE0RSIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTQiLCJrIjoiSzk1NkVCNTYiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.COGbS8jriEgSqp9_sTpZS07afpzMHKUg4my6ccc1JcFV_K417dNjT1MgPbP49vcwq1NC9W2iZ_bLmwHudRPlRP9_SwdKlC_sib7qhtHyEeH-7LZp4qI_lWXkTFuDHUE9yb-HHxuFJzYl-7LfDlvxe-SioDrZROrTrkRdSpMpDpIgKVC9TnuMzeAg3fRYTItFOOEbh8gt4kcFhQ8juEHJJhTx2b9Or2yff_ha-Vt2G11yK82wOZFLb3MGGLFh9WuZOy3ntm_aYhrkTuQJvkuhSgc2W2eTOHfZXnavkjhJm4cYuFM0PRBTdGF_ixmrOv42IQoqQgy64_IJaruDiCgOhg": {
-      "revoked": true,
+      "revoked": false,
       "tier": "PRO",
       "expires_at": "LIFETIME",
       "machine_id": "TCSV-3BC6-600B-114E"
     }
   },
-  "manifest_sig": "RNlRi4pEjGLwfzazZnDCojgXI-c8Jp8OIeb0c3pvASrcrFcXl6fdvEAa2c50YG3bymfWXHNRpykeJgK76ahP6yKVPbBDzOeQe-pkB7pNDrhKtXCdHUD7TBwoDMdUZ81Zlntpeto-xP3KXCh2XXIEzVSWphV_Vc3WxAPu-HOSqLLfcsrMZPaOIUbRWDIp92gYoRuonebFFUhbgk0X6Pvzmsuk3FHk4wtL45SHBoKAjuHJ2ij65YmXdnm5NVFlWzj4hBX00vDGCPH6cSr-B5Z8mjwgigbnbRMr-6tHLoSgjz8bvf1CtcPlVnPUJABgDSyh7RIQ6feUL_eyPmNBtudkSQ"
+  "manifest_sig": "J0obpbkj_fJ-iu5i_AFC6Bl9rrvi7sErIRukpZyJEzbaS4QIRa4_8b5YjaV3esrYfaA3JxXoZjoYc1nObV-X0B4yOG_JvnyO3BWlJjPgdIUQk-zMUWSqSVtoXPYOnNXYeqAD4rKxd6MgajXiK3UtB5lZehDptSIxowJBAm6xZjvBPbUMrqzhQv0t2DjbJJvpxhYfJYIvstwUEdtsAeu0u613jSAs5tZ8CatExd39oj7Ndf_bKBrb7kaK2NY98EwYP7KoT8agHTjhhZk_jdiEd6nPMcx2eoVGpIjlzhUH_1CqgMbp-2bu-_xD7ytkUYdpDoH8_ZvTUtJKRbypHsZg1w"
 }
