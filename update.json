@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:20:30",
+  "updated_at": "2026-12-17T18:16:05",
   "total_keys": 2,
   "revoked_ids": [
     "K36477E8",
@@ -43,10 +43,10 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "DLotNoZCH5fVNzEyWAsi73LPQFuKeop7aB_28D3jSGonQJqPfmGKBbA1Df7Sg6bHLogDQSLY-BEtQUh5SxJCOB67oNC9Ual-r9bM_oB5vorB05YJ5MZ6RFbGvVxxikxJHqgBdlvLq2YpZzKffaFczi6wRq-fx4lMqvbD3VB8mTEJd6PTT3mvNa4WZaUGcpKe915OaSWm1u5yi_73RRrcbkD2adf1Yo3wIPLvOAO5u1kfWz2oabhTVzfynI3GHxyBYY_PV5r_sS_7HV6FQb614pjm7Iek_zKX6WKb6K1N_ihCwzU7ZeHv9ofBdsfCckdc9ziOBzr3ceBrhIjJKcScsw",
-  "version": "1.0.2",
+  "manifest_sig": "R65fbzHKd-35a8hFSdEnAdYUtR7xN0XeLe7hiI-kUgaB244ZHTaQ8Klt_j5fqAqDbsJYUcc41s4aj_W3-UGBbaUvk1wfV47WRT66DumvZ-YE07uq8_PT0V2bMVpkW7tNMRG3phOpu-SOvyjQ3w5f5q9eTLgefQGn6SP--6loFzFvyuubMSJaHsXkQvvRJV7pVXW3tqKEfzPXOzTj8QQbe8Y5PPDwgyb9CWzGbsS6y_H3ZBABSbVYlYecvsD04Wb4JIrlRoJnCa7uTCNl1KVxVXsffLhMl7If6I_gFHRT6K3QPHHoRfFJr4JaW6TFfRr-9Be1IMui9bUNFfi8jcyATg",
+  "version": "1.0.3",
   "mandatory": true,
   "release_published": true,
-  "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.2/Threads-Studio-Pro-Share.zip",
-  "changelog": "Bản cập nhật v1.0.2"
+  "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.3/Threads-Studio-Pro-Share.zip",
+  "changelog": "Bản cập nhật v1.0.3"
 }
