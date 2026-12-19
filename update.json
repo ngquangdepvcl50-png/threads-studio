@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:34:27",
+  "updated_at": "2026-12-19T21:39:23",
   "total_keys": 2,
   "revoked_ids": [
     "K36477E8",
@@ -29,13 +29,13 @@
     "K1911F7D": {
       "revoked": false,
       "tier": "PRO",
-      "expires_at": "LIFETIME",
+      "expires_at": "2026-12-26",
       "machine_id": "TCSV-2044-05EA-3698"
     },
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0yMDQ0LTA1RUEtMzY5OCIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTkiLCJrIjoiSzE5MTFGN0QiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.gqyjgSa--S758uD8eEN_mDvPv5gX2NbS8CfuRGQ-PUV9TN1L5xX4hlKn4o6T7_Nbvh0Jjk2hi0S_yHRBLoH3zm3-waiYHAuCBxfTidM_RiiyZBA86zJG7XwPwFAaye8VbsO2UvrSc3xB-6mTwSknOM9skx0PWvGACWbPV8sbED0Yq6ZOmLCyUlUCn6cjwlxsYcTU--sKv3IpTwVAX9sJFPjePtn3yWq052Bv9US-pnsQ8eDswATOXUxDhHhx6Hc_dthVVn0Yn2ONVl17aciTMnqJVzNyWgPsOP0O93NTD_tVTEZQiN0eKtcneAJhJySK_sxZEcilb6L8fXhy24gohA": {
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0yMDQ0LTA1RUEtMzY5OCIsImUiOiIyMDI2LTEyLTI2IiwicCI6IlBSTy03RCIsInQiOiJQUk8iLCJpIjoiMjAyNi0xMi0xOSIsImsiOiJLMTkxMUY3RCIsInUiOiJLaMOhY2ggaMOgbmcifQ.Nl3pXTc3lWFpyL5ml66j09CUuNKAOat17oItKo2ZM8vPZMioOfW9DclIJua1ZcuoT48eXr_kf1aAXkYcbaO7SJKK-Fp7f4KZyeTrxBpzhnQNMFutSIgTJ172mvTB_znMK7IHPew7zY0uvxfJDIr0uVo_9YBcOE34uIT_KI-Dbkzm_ufv6dGAmvXd59llYeN4UfsMeoPZFZN1saNMKiCtfSkHF51GeJj4q5bVc5NSc4m3P-wBwAs-rBJJ8N8757gl6-44w4DMFCH48_T0D0EroqeMS6b0Ql2gv58Buc2zBw3N8GcSFjDssGaQLo0TCugWRDo8N2jNXKfUVFQWe_8izg": {
       "revoked": false,
       "tier": "PRO",
-      "expires_at": "LIFETIME",
+      "expires_at": "2026-12-26",
       "machine_id": "TCSV-2044-05EA-3698"
     },
     "KC484A19": {
@@ -51,17 +51,17 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "NaQ7DF0vvcNJsbEOI8QAQEMuT5cPlS7iNK3DqDsTSgIMkV_fUo88MWWwa1Vi8GwfL9wCSdHn8jOQXyUz3q4RH9J4Lp9lMjNKDyQm_29WN-2nq0B1Kl6Ziuztc6QxIPzKkIkoivIJTCzf8D08Id5S_ZWndKlga_yvdmvpDEw9OGNf5codIna2751knC_UFapx5B9f3Xv94kHCaZmdnd9v5QFJafI3syhI8xAxtYiJXKDdLa0AWVCiOsrOhm8EGsBmGbbE9bxNcDb052IMumW36Y1BWvlSqeKN_9xuOls-GUV3pT49byag9M6b7ojvKlMiphFiYLL0tXum6wAvSrdwAA",
+  "manifest_sig": "RuiU1ZAby23nu4I-EpKSHQRkDZh8efh3KdAo4z6BAA4GjweOeFGxTsifSXQSaoKaGflRUI5HXSeYHQ2kLzRjNMNfOx4n2vaqcJKQEOaCOGFP_TE0R8m3lmp7pcI_heNbPlNdpUmAskVGFvwkwJCyQUC0qE22zkrGXKkqOQZIvQtZkeB5CiQwfNlExarGJZTf3UX282lAoJEjMBlYrvzWspO4Tk0TieXU0lNlh1OxV4gJTTPJno9zmRt83W9DSnAb32uKXxOcZ8OTYctyBkh-wtGRmr6-AELrtZXV4AmhtC4nkAtMlJFSsVInred_VLVRqLPzScolbBNjOMgHOV6FSQ",
   "version": "1.0.3",
   "mandatory": true,
   "release_published": true,
   "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.3/Threads-Studio-Pro-Share.zip",
   "changelog": "Bản cập nhật v1.0.3",
-  "android_version": "1.0.11",
-  "android_version_code": 10,
-  "android_mandatory": false,
+  "android_version": "1.0.12",
+  "android_version_code": 12,
+  "android_mandatory": true,
   "android_release_published": true,
-  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.11/Threads-Studio-Pro-Android-Share.apk",
-  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.11/Threads-Studio-Pro-Android.apk",
-  "android_changelog": "Bản cập nhật Android v1.0.11"
+  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.12/Threads-Studio-Pro-Android-Share.apk",
+  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.12/Threads-Studio-Pro-Android.apk",
+  "android_changelog": "Bản cập nhật Android v1.0.12"
 }
