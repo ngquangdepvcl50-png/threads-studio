@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:28:08",
+  "updated_at": "2026-12-19T18:28:16",
   "total_keys": 2,
   "revoked_ids": [
     "K36477E8",
@@ -25,13 +25,13 @@
     "KE25E116": {
       "revoked": false,
       "tier": "PRO",
-      "expires_at": "2027-01-18",
+      "expires_at": "LIFETIME",
       "machine_id": "TCSV-2044-05EA-3698"
     },
-    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0yMDQ0LTA1RUEtMzY5OCIsImUiOiIyMDI3LTAxLTE4IiwicCI6IlBSTy0zMEQiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTkiLCJrIjoiS0UyNUUxMTYiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.D09AxRP4_r5ZbvFb4HarGfWAdom9d8RWZpPDtksw_szICdBHTbOALtF_S56XMjnBYPscNgbwktpTeqUul9RMl4JT1J4M9NiNqRCm9-H2Jt9DOoPYPuv9VlORpQgsJtW72C3fBGvh0AcBOWWIkVwJ6fwsT6BgZ90lki-oaP7hEIaR9XHMvbKBFr60op3N3algBGidM1dwu7mxspcETVI4U5iMLm9Esm_-HCWCbOjUsawD2cAWlJkfvWhrGeTMNLwYCojV949th3tmZPUrrDLnMcyq73lDpvpqsthI-3UllgbEIOdrPsXGEmJLy6B9rcGIPxkOTo7rbGRec2ymkV8pDw": {
+    "TCSP-eyJ2IjoxLCJtIjoiVENTVi0yMDQ0LTA1RUEtMzY5OCIsImUiOiJMSUZFVElNRSIsInAiOiJQUk8tTElGRVRJTUUiLCJ0IjoiUFJPIiwiaSI6IjIwMjYtMTItMTkiLCJrIjoiS0UyNUUxMTYiLCJ1IjoiS2jDoWNoIGjDoG5nIn0.OK0L2gzFnxhFp92RSdbVjJwnp2yhPTiaWq2YWVgFbKOjI1-vI_BBGHmJCPSsRNL-MbHV8_kTwaCN24_Hza4z4hXXOY7TSybFRPGiXfW7yoRKsDNTLEu8Q-hYOnvpuC71CZSTdvl9AJ5lxHW8NCbqWyejwuZ85ZbhEF1-RID2j4ZmTFC3Z4o1ODKogI1yZXz8FrHSoTOfQ22jr1Q7I9E3XVUdXAHIjmTrVNKkP2_lnrSnYbCR8TMQ42QnkDpR9FGHxp9bVAuAK5tmsjK6Jwm-PbopsrExu_ZfRoy3Wi3e0Nl1XKXXu28HoGJUwxWIIpp8dFDPgt0FHMcJ4mmchc6n2g": {
       "revoked": false,
       "tier": "PRO",
-      "expires_at": "2027-01-18",
+      "expires_at": "LIFETIME",
       "machine_id": "TCSV-2044-05EA-3698"
     },
     "KC484A19": {
@@ -47,7 +47,7 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "cOPOJKBnwu-STCJpj1PGayvSl6WvxqmRBK8sE5aUTi6FjL6PGUcU20nxTBeRylygfeBcrNd_VNGl5rDpBcOIoFi9b7WQgcfRd0tRJ_36TviUoFfv4sLXYi71c6_d3LllOemnaWE_TzPQ_9htABm1InM_fX2JSImGZDG0lgobj1TicHX0wo3JfsgO4iFCIyJphfrjK0urzKggSp-cjKxapav-o0lip_dnFdfdo3UjMjJbB2L1OYi-AVvswS7R1Yaxp3HrxXoo-877hjh1AD7S8h3CdgyoNOVquFtrLL4MeotLQhqBb7w1Yiuucxs0eck4bExxJ1zW-m5lZ0MXStOADg",
+  "manifest_sig": "UpKdQjgOQcxnbDV4ZyBAS_teDMof932rTFDCm9Ua9omfYmf6fqzYCj_93u6Xj_bnZh7TB9O-jB2D2YAszhacsbtGn2cxxylJLq03oGAOmO86hfcOqicNrlSWWnv1J-n4sVYCcnh1kqCOFVpkXXOdQGdyig8-PK8LUtamtVuzPaBSUEuLqSnK9JstBR-A45_0CjFTLBjBQ1NRDVR_V5JvdqppNHwW5Ciswx2iSVjFMs8cT_sM8nIO662YIcI83wm1Yf-U5lsk-KSOdiz_tiUNg0wwKxuQUm6vCv161oghd4cbxms9jwAdWgmWf4ctKCd4JS-I6YiHqJNggW4vsefBmA",
   "version": "1.0.3",
   "mandatory": true,
   "release_published": true,
