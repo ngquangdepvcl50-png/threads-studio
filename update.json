@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:00:24",
+  "updated_at": "2026-12-20T01:18:00",
   "total_keys": 2,
   "revoked_ids": [
     "K36477E8",
@@ -51,17 +51,17 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "R6AygVZqe9H2D82veEmW1c0gen5D7W8FAp-JwTMNO2oN0jdv8HUDM9krpf_GxepxAtQyHWbibDIc9BjOoPBSyKIqCZX67QOBj5Bk53yjFXq5yD7SZchI7l1WsH-0gyPOto5PxMb-jOExNitkMaRkcmNjV0cCOtgV551wANedMGoBpsDpNCectdqXh02tZDihIFCcY60mBo7HZNgZf7o4BV4euMaN0G4r0Tg8NoKf6U03vBJi2fGvKqPBonIzCQxsDQv7SSJcpClehWwe_wxO1WRYeG_JwHxdC--1nNmgYWdPBUNII3IoT-MaiAyS97G_P5EfHUDU_vUMOw6PFAQUJA",
+  "manifest_sig": "cUAbMklEydNdRcwNwi2Ujmi21M_FsYGWGNsyb3-7p18HV5iYUEKf4cXY5F7HVb_f2CPcjofJQNP1TcxhfvzzhTWeS1zSArCeBpGBVCopHBMzxyPKxPNN-vNU6AF5DpnMUMcgr33pL02Xcd73DKAfI-Qy9yvNtlhIxMOZw8xuCW6bE1EfZnvyjqzT7_BMu1Zm5W7UPtPiMl68x2faC0nxmkGb6tTaG1oCDbEjoa5bYVNv-xAgiNbHmsxI2phzt_ED8KaAarxKV2i-p48FPYdCyb7u2Dcv-bbimLXStrIAEMjhcOtILcC8NtwCArAIMSokMpXOw87_fO6zGejprxWBGg",
   "version": "1.0.3",
   "mandatory": true,
   "release_published": true,
   "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.3/Threads-Studio-Pro-Share.zip",
   "changelog": "Bản cập nhật v1.0.3",
-  "android_version": "1.0.17",
-  "android_version_code": 18,
-  "android_mandatory": true,
+  "android_version": "1.0.18",
+  "android_version_code": 20,
+  "android_mandatory": false,
   "android_release_published": true,
-  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.17/Threads-Studio-Pro-Android-Share.apk",
-  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.17/Threads-Studio-Pro-Android.apk",
-  "android_changelog": "Bản cập nhật Android v1.0.17"
+  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.18/Threads-Studio-Pro-Android-Share.apk",
+  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.18/Threads-Studio-Pro-Android.apk",
+  "android_changelog": "Bản cập nhật Android v1.0.18"
 }
