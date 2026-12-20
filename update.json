@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:31:17",
+  "updated_at": "2026-12-20T21:46:48",
   "total_keys": 3,
   "revoked_ids": [
     "K36477E8",
@@ -63,17 +63,17 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "COSdW2OGe3UCeV1xNGGPvCvvzjC_NlYUeCPRv4479G5eRXDabqgB71bhVOB_LIUGVWiiC4zkmZ-Qv_fUFjXiyIAG4w7qKMxeB2mD8hD2YW1HmBSOvPJhb7sAK8Ev3vQrmYT8UKFa-CDqoWn6OiIVORQNEhg_PI2a1RsE-7MXDYnaQNlVGQViYjm_Cedthk1alKRcztnbV-W_b3WFDIr1oL09g5c_pl3Vg8ovvosVtLw7E4hqxg4QToZj8enYAd5X1-EtDy8HOGxaIRWtMUVk9nmyKmtby165uunh4gGM5x2s6AiYu14pjivKJp_7l3UK26vECyAxJofO31qK5j5h9g",
+  "manifest_sig": "QGxelRMp5HjBV-mdga8-LUQanXX36bCTYwFdtGa-tb1fByExL_So2HMHQ2dD94bR2kd6xkxpLD6YelPeD4jEmxIvU2DJN78wmgiA7jr6JZOy2qIw0ShVZD_ZgM2YX65bcZYkxBuRoC21xLA1GpPZ9xqPx1t-YcGezkIxkjaClief4YNJvf545GgZO90OvUrOR4IjW8SDtE7SYAYB4BwiwEbh6vv5tQzmH32D8QLQ1uiRRnGW3K4AYlX87HU_RcQp2LzD8jx7GPB4qC2IOrBpm2AhgdpkHS3GbsKU5NcihQuu3hcUY49wRbnWAQwsTd9VzWqXZimb-HT_4j8mkWemYQ",
   "version": "1.0.6",
   "mandatory": true,
   "release_published": true,
   "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.6/Threads-Studio-Pro-Share.zip",
   "changelog": "Bản cập nhật v1.0.6",
-  "android_version": "1.0.23",
-  "android_version_code": 25,
-  "android_mandatory": true,
+  "android_version": "1.0.25",
+  "android_version_code": 27,
+  "android_mandatory": false,
   "android_release_published": true,
-  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.23/Threads-Studio-Pro-Android-Share.apk",
-  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.23/Threads-Studio-Pro-Android.apk",
-  "android_changelog": "• Nâng cấp giọng đọc AI Offline sang VieNeu-TTS v3 Turbo chuẩn phòng thu 48 kHz (giống 100% PC, không rè, rõ chữ)\n• Đúng 10 giọng đánh dấu sao (★) gốc từ CIT Voice Studio, nhẹ hơn chỉ ~201 MB\n• Sửa triệt để lỗi văng app do tràn bộ nhớ (bật largeHeap + đọc trọng số streaming 64 KB)"
+  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.25/Threads-Studio-Pro-Android-Share.apk",
+  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.25/Threads-Studio-Pro-Android-Share.apk",
+  "android_changelog": "Bản cập nhật Android v1.0.25"
 }
