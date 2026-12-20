@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:18:14",
+  "updated_at": "2026-12-20T21:31:17",
   "total_keys": 3,
   "revoked_ids": [
     "K36477E8",
@@ -63,17 +63,17 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "Mb72YRcxxK7AMzEteqwwkgPix6NnSWpQ2HnUCxg8u-WPblImEL9qmYtkJI6KUxWOMAuuEgE82Ro3hfptuAi4DC7zhn3G7f9tyRjQbRG8IFMd78TDsO6kLVLLzaa0HPPUNgPkt4GdkSraqFECoUaiu8I-qB5IrKwZv9tiHHpRZSo1xYVodF_b7nxMBAt464h58ndqyYjq1eHUTki7siZBLC2qGTynrV8nhgAzzCeKvquDbgAzOULQC6_ArMGTrWuJQR1nBGEa7o58imxnEHLTHTRbP8a-Hj-2yR0Qu9iHcKFDMI-CyjVcg3_AE09YGUXZCNQtYLtWWb_3IX7g4q6znw",
+  "manifest_sig": "COSdW2OGe3UCeV1xNGGPvCvvzjC_NlYUeCPRv4479G5eRXDabqgB71bhVOB_LIUGVWiiC4zkmZ-Qv_fUFjXiyIAG4w7qKMxeB2mD8hD2YW1HmBSOvPJhb7sAK8Ev3vQrmYT8UKFa-CDqoWn6OiIVORQNEhg_PI2a1RsE-7MXDYnaQNlVGQViYjm_Cedthk1alKRcztnbV-W_b3WFDIr1oL09g5c_pl3Vg8ovvosVtLw7E4hqxg4QToZj8enYAd5X1-EtDy8HOGxaIRWtMUVk9nmyKmtby165uunh4gGM5x2s6AiYu14pjivKJp_7l3UK26vECyAxJofO31qK5j5h9g",
   "version": "1.0.6",
   "mandatory": true,
   "release_published": true,
   "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.6/Threads-Studio-Pro-Share.zip",
   "changelog": "Bản cập nhật v1.0.6",
-  "android_version": "1.0.22",
-  "android_version_code": 24,
-  "android_mandatory": false,
+  "android_version": "1.0.23",
+  "android_version_code": 25,
+  "android_mandatory": true,
   "android_release_published": true,
-  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.22/Threads-Studio-Pro-Android-Share.apk",
-  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.22/Threads-Studio-Pro-Android.apk",
-  "android_changelog": "Bản cập nhật Android v1.0.22"
+  "android_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.23/Threads-Studio-Pro-Android-Share.apk",
+  "android_personal_download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/android-v1.0.23/Threads-Studio-Pro-Android.apk",
+  "android_changelog": "• Nâng cấp giọng đọc AI Offline sang VieNeu-TTS v3 Turbo chuẩn phòng thu 48 kHz (giống 100% PC, không rè, rõ chữ)\n• Đúng 10 giọng đánh dấu sao (★) gốc từ CIT Voice Studio, nhẹ hơn chỉ ~201 MB\n• Sửa triệt để lỗi văng app do tràn bộ nhớ (bật largeHeap + đọc trọng số streaming 64 KB)"
 }
