@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:05:33",
+  "updated_at": "2026-12-20T21:05:54",
   "total_keys": 3,
   "revoked_ids": [
     "K36477E8",
@@ -63,12 +63,12 @@
       "machine_id": "TCSV-713A-4733-DD8F"
     }
   },
-  "manifest_sig": "E49aluszpc8aA6hh0Wa3OEAmqG3r-8Vj_FJoEKrB3FzaImTgkZRYLe89e8fdpun6vj_sT-4h0m9Q1D6L0ulUyyRgWOp27BmS_ilIQA8hglZIr-m3JY-rrOX1uYRdqv90U-K3KXp8zyRRqvwz91JAKGkd9AOuOCfCEav40JG4rLH_YftvPwTU3LV4nz5wiB8vOvl7MI6ypmdiHFjy67j-FbHuxsi2imRu-7Tv4zyLRwUDEspqKQcaGjSSctDiq0fAgwu4Vc58gcuwn7C9rJ8L-2ult-3YyBfGaagCgZ-OrhNOpKERta9o6JzkJSJnlYWqfEMd3maYNe_JyalAb3lLlQ",
-  "version": "1.0.3",
+  "manifest_sig": "Rl1m8yzG1w6a6R6X-9_3vWMGWcrDlAIj-WRlRjUOPYVrCrO6omcpNze6tnoPhOMtBEMprJ7D9nYdw8Swbz6z0KvcWglojjqRUi749gXnAVBx4oafr46s9HWrqumXXIvU0r2U-anj4PGofNx0sShjVZQtWVq8SDz2kZc3mJK8gJhybOofHxCTaRo-UtDTKXo6V25tTafufoVGukv5CnUN70r253MqTH3MLXLBqeUWNr0bV9tVtALUB7wnoPxynxiCdOIhaHQ3dtI5E_exKt_vOanbG6vWGaSQaD4DyLXrGfBcgOBLNR_dcrQdcQcOM66TlHBaag59aDheGDV-ws94hg",
+  "version": "1.0.6",
   "mandatory": true,
   "release_published": true,
-  "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.3/Threads-Studio-Pro-Share.zip",
-  "changelog": "Bản cập nhật v1.0.3",
+  "download_url": "https://github.com/ngquangdepvcl50-png/threads-studio/releases/download/v1.0.6/Threads-Studio-Pro-Share.zip",
+  "changelog": "Bản cập nhật v1.0.6",
   "android_version": "1.0.21",
   "android_version_code": 23,
   "android_mandatory": true,
